@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "single-word-production-dutch"
+version = "1.0.0"
+description = "Neural decoding of single word production from intracranial EEG"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+    "pandas>=1.5",
+    "pynwb>=2.3",
+    "matplotlib>=3.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+swpd-extract = "single_word_production.extract_features:main"
+swpd-reconstruct = "single_word_production.reconstruction:main"
+swpd-visualize = "single_word_production.visualize:main"

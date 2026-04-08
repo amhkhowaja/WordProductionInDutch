@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Environment config (personal paths)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Output directories
+features/
+results/
+
+# OS
+.DS_Store
